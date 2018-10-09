@@ -1,0 +1,3 @@
+Welcome to the CERIGame wiki!
+
+Ici, on va mettre des informations pertinentes pour le projet. Ca peut être des remarques, des questions, des documents, etc...
