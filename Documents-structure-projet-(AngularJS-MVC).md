@@ -14,11 +14,11 @@ _Explication_: TODO
 **Structure des répertoires**
 
 En suivant les instructions du sujet, il convient de répartir les éléments MVC comme suit:
-- _Modèle_: répertoire app/services
-- _Vues_: répertoire app/views
-- _Contrôleurs_: répertoire app/controllers
+-**Modèle**: répertoire _app/services_
+- **Vues**: répertoire _app/views_
+- **Contrôleurs**: répertoire _app/controllers_
 
 Pour les éléments périphériques à l'application:
-- _Connexion DB_: répertoire lib
+- **Connexion DB**: répertoire _lib_
 
 Ne pas hésiter à compléter au fur et à mesure. Je me suis référé au projet MVC PHP de l'an dernier pour voir la structure générale.
