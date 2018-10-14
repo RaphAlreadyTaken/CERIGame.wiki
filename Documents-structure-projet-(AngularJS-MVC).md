@@ -14,7 +14,7 @@ _Explication_: TODO
 **Structure des répertoires**
 
 En suivant les instructions du sujet, il convient de répartir les éléments MVC comme suit:
--**Modèle**: répertoire _app/services_
+- **Modèle**: répertoire _app/services_
 - **Vues**: répertoire _app/views_
 - **Contrôleurs**: répertoire _app/controllers_
 
