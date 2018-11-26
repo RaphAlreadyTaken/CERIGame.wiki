@@ -4,4 +4,4 @@
 - Lancer _mongod_ sur la machine locale dans un terminal
 - Ouvrir un nouveau terminal et lancer _mongo_. 
 - Executer la commande _mongorestore -d db chemin_vers_le_dossier_dump_
-- **Bimbadabim bibadaboum**
+- **Bimbadabim bimbadaboum**
