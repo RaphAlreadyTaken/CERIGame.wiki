@@ -1,5 +1,5 @@
 - Se connecter en ssh sur pedago2a via un terminal linux (ne pas oublier le VPN)
-- Executer la commande: _mongodump --db nom_de_la_bdd --collection nom_de_la_collection_ (ex: pour récuperer la collection Quizz: mongodump --db db --collection quizz). Un dossier "dump" est créé à la racine du dossier personnel sur pedago02a.
+- Executer la commande: _mongodump --db nom_de_la_bdd --collection nom_de_la_collection_ (ex: pour récuperer la collection Quizz: _mongodump --db db --collection quizz_). Un dossier "dump" est créé à la racine du dossier personnel sur pedago02a.
 - Récupérer ce dossier pour le stocker en local (avec lecteur réseau Windows par exemple)
 - Lancer mongod sur la machine locale dans un terminal
 - Ouvrir un nouveau terminal et lancer mongo. 
