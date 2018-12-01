@@ -33,5 +33,5 @@ Cette méthode effectue une requête HTTP POST vers l'adresse _http://localhost:
 2. Créer le fichier route _newRoute.js_. Dedans, gérer la connexion à la base concernée (cf. fichiers existants pour les détails).
 
 3. Mettre à jour le fichier _server.js_:
-- Ajouter la ligne var updateProfil = require('./CERIGame/app/routes/newRoute'); //Import fichier newRoute.js
-- Ajouter la ligne app.use('/newRoute', newRoute) //Utilise la variable newRoute (importation newRoute.js)
+     - Ajouter la ligne var updateProfil = require('./CERIGame/app/routes/newRoute'); //Import fichier newRoute.js
+     - Ajouter la ligne app.use('/newRoute', newRoute) //Utilise la variable newRoute (importation newRoute.js)
