@@ -15,17 +15,11 @@ this.method = function(param)
 {
 
 	return $http
-
 	.post('http://localhost:3131/newRoute', {'paramPost': param})
-
 	.then(function(response)
-
         {
-
-                return response;
-
- 	});
-
+            return response;
+        });
 };
 
 Cette méthode effectue une requête HTTP POST vers l'adresse _http://localhost:3131/newRoute_ avec un paramètre _paramPost_.
