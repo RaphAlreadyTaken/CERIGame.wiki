@@ -10,13 +10,13 @@ Pour créer une route du service vers une base de données, il faut suivre les �
 
 1. Ajouter une fonction dans le service:
 
-this.isLoggedIn = function()
+this.method = function(param)
 
 {
 
 	return $http
 
-	.post('http://localhost:3131/checkLog', {'id': userId})
+	.post('http://localhost:3131/newRoute', {'paramPost': param})
 
 	.then(function(response)
 
@@ -27,3 +27,11 @@ this.isLoggedIn = function()
  	});
 
 };
+
+Cette méthode effectue une requête HTTP POST vers l'adresse _http://localhost:3131/newRoute_ avec un paramètre _paramPost_.
+
+2. Créer le fichier route _newRoute.js_. Dedans, gérer la connexion à la base concernée (cf. fichiers existants pour les détails).
+
+3. Mettre à jour le fichier _server.js_:
+- Ajouter la ligne var updateProfil = require('./CERIGame/app/routes/newRoute'); //Import fichier newRoute.js
+- Ajouter la ligne app.use('/newRoute', newRoute) //Utilise la variable newRoute (importation newRoute.js)
