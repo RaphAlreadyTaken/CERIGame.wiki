@@ -14,10 +14,10 @@ Le contrôleur, enfin, va renvoyer les informations mises à jour à la vue pour
 
 Il faut suivre quelques étapes pour créer un contrôleur et un service associé:
 
-1. Créer le fichier trucController dans le répertoire controllers.
+1. Créer le fichier trucController.js dans le répertoire controllers.
 2. Dans le fichier app.js -> Ajouter la ligne app.controller('trucController', trucController)
 3. Dans les fichiers index.html et login.html -> Ajouter la ligne <script src="/controllers/trucController.js"></script>
-4. Créer le fichier trucService dans le répertoire services.
+4. Créer le fichier trucService.js dans le répertoire services.
 5. Dans le fichier app.js -> Ajouter la ligne app.service('trucService', trucService)
 6. Dans les fichiers index.html et login.html -> Ajouter la ligne <script src="/services/trucService.js"></script>
 
