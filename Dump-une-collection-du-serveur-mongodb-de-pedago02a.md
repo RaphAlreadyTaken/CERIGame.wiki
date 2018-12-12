@@ -2,6 +2,6 @@
 - Executer la commande: _mongodump --db nom_de_la_bdd --collection nom_de_la_collection_ (ex: pour récuperer la collection Quizz: _mongodump --db db --collection quizz_). Un dossier "dump" est créé à la racine du dossier personnel sur pedago02a.
 - Récupérer ce dossier pour le stocker en local (avec lecteur réseau Windows par exemple)
 - Lancer _mongod_ sur la machine locale dans un terminal
-- Ouvrir un nouveau terminal et lancer _mongo_. 
+- Ouvrir un nouveau terminal et ne pas lancer _mongo_. 
 - Executer la commande _mongorestore -d db chemin_vers_le_dossier_dump_
 - **Bimbadabim bimbadaboum**
